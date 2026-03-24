@@ -1,92 +1,106 @@
-# design-pattern-cookbook
+# 🍳 Design Pattern Cookbook
 
+A comprehensive collection of **Gang of Four (GoF) design patterns** implemented in multiple languages with clear explanations, real-world examples, and idiomatic code.
 
+## Languages
 
-## Getting started
+| Language | Directory | Patterns |
+|----------|-----------|----------|
+| 🟦 TypeScript | [`typescript/`](./typescript/) | 23 GoF patterns |
+| 🦀 Rust | [`rust/`](./rust/) | 23 GoF patterns |
+| 🐹 Go | [`go/`](./go/) | 23 GoF patterns |
+| 🐍 Python | [`python/`](./python/) | 23 GoF patterns |
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+## Pattern Categories
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+### Creational Patterns (5)
+> How objects are created
 
-## Add your files
+| Pattern | Description |
+|---------|-------------|
+| **Abstract Factory** | Create families of related objects without specifying concrete classes |
+| **Builder** | Construct complex objects step by step |
+| **Factory Method** | Define an interface for creating objects, let subclasses decide which class to instantiate |
+| **Prototype** | Create new objects by cloning existing ones |
+| **Singleton** | Ensure a class has only one instance with a global access point |
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
+### Structural Patterns (7)
+> How objects are composed
+
+| Pattern | Description |
+|---------|-------------|
+| **Adapter** | Convert the interface of a class into another interface clients expect |
+| **Bridge** | Separate an abstraction from its implementation |
+| **Composite** | Compose objects into tree structures to represent part-whole hierarchies |
+| **Decorator** | Attach additional responsibilities to objects dynamically |
+| **Facade** | Provide a unified interface to a set of interfaces in a subsystem |
+| **Flyweight** | Use sharing to support large numbers of fine-grained objects efficiently |
+| **Proxy** | Provide a surrogate or placeholder for another object to control access |
+
+### Behavioral Patterns (11)
+> How objects communicate
+
+| Pattern | Description |
+|---------|-------------|
+| **Chain of Responsibility** | Pass requests along a chain of handlers |
+| **Command** | Encapsulate a request as an object |
+| **Interpreter** | Define a grammar and an interpreter for a language |
+| **Iterator** | Provide a way to access elements of a collection sequentially |
+| **Mediator** | Define an object that encapsulates how a set of objects interact |
+| **Memento** | Capture and restore an object's internal state |
+| **Observer** | Define a one-to-many dependency between objects |
+| **State** | Allow an object to alter its behavior when its internal state changes |
+| **Strategy** | Define a family of algorithms, encapsulate each one, and make them interchangeable |
+| **Template Method** | Define the skeleton of an algorithm, deferring some steps to subclasses |
+| **Visitor** | Define a new operation without changing the classes of the elements on which it operates |
+
+## Structure
+
+Each language directory follows the same structure:
 
 ```
-cd existing_repo
-git remote add origin https://git.teko.vn/anh.tv/design-pattern-cookbook.git
-git branch -M main
-git push -uf origin main
+<language>/
+├── README.md                    # Language-specific guide & pattern knowledge
+├── creational/
+│   ├── abstract-factory/
+│   │   └── main.<ext>          # Implementation + example usage
+│   ├── builder/
+│   ├── factory-method/
+│   ├── prototype/
+│   └── singleton/
+├── structural/
+│   ├── adapter/
+│   ├── bridge/
+│   ├── composite/
+│   ├── decorator/
+│   ├── facade/
+│   ├── flyweight/
+│   └── proxy/
+└── behavioral/
+    ├── chain-of-responsibility/
+    ├── command/
+    ├── interpreter/
+    ├── iterator/
+    ├── mediator/
+    ├── memento/
+    ├── observer/
+    ├── state/
+    ├── strategy/
+    ├── template-method/
+    └── visitor/
 ```
 
-## Integrate with your tools
+## Philosophy
 
-- [ ] [Set up project integrations](https://git.teko.vn/anh.tv/design-pattern-cookbook/-/settings/integrations)
+- **Idiomatic code** — Each pattern is written the way a native developer of that language would write it, not a direct translation from Java
+- **Runnable examples** — Every implementation includes a `main` function with example usage
+- **Real-world scenarios** — Examples use practical domains (not just `Shape` and `Animal`)
+- **Clear documentation** — Each language has its own README explaining patterns in context
 
-## Collaborate with your team
+## Author
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
-
-## Test and Deploy
-
-Use the built-in continuous integration in GitLab.
-
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing(SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thank you to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+**Trần Việt Anh** ([@anh.tv](https://git.teko.vn/anh.tv))
 
 ## License
-For open source projects, say how it is licensed.
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+MIT
